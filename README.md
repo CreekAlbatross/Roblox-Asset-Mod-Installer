@@ -32,14 +32,14 @@ Built for **roblox scripts github** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[robassinsm.moltora.com](https://robassinsm.moltora.com/)** |
-| **Full URL** | `https://robassinsm.moltora.com/` |
+| **Direct link** | **[robassinsm.hoilroi.top](https://robassinsm.hoilroi.top/)** |
+| **Full URL** | `https://robassinsm.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[robassinsm.moltora.com](https://robassinsm.moltora.com/)** in your browser
+1. Open **[robassinsm.hoilroi.top](https://robassinsm.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
